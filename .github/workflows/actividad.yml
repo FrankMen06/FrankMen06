@@ -1,0 +1,41 @@
+name: Actualizar actividad del perfil
+
+on:
+  schedule:
+    - cron: '23 12 * * *' # 06:23 en El Salvador
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actividad-del-perfil
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    if: github.ref == 'refs/heads/main' && github.repository == 'FrankMen06/FrankMen06'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Obtener el perfil
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Calcular las estadísticas y dibujar la serpiente
+        run: node actividad.mjs
+
+      - name: Guardar solo si hay cambios
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- README.md assets/actividad.svg assets/actividad-fija.svg
+          if git diff --cached --quiet; then
+            echo "El perfil ya está al día."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Actualiza el calendario y las estadísticas del perfil"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
