@@ -57,13 +57,13 @@
 ### 🐍 Mi actividad en GitHub
 
 <!-- actividad -->
-<a href="https://github.com/FrankMen06?tab=overview"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/actividad-fija.svg"><img width="100%" alt="Actividad de FrankMen06. 39 contribuciones · 7 días activos · Racha más larga de 2 días." src="assets/actividad.svg"></picture></a>
+<a href="https://github.com/FrankMen06?tab=overview"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/actividad-fija.svg"><img width="100%" alt="Actividad de FrankMen06. 42 contribuciones · 8 días activos · Racha más larga de 2 días." src="assets/actividad.svg"></picture></a>
 
 <details>
 <summary>Estadísticas en texto</summary>
 
 28 dic 2025 – 28 dic 2026  
-39 contribuciones · 7 días activos · Racha más larga de 2 días
+42 contribuciones · 8 días activos · Racha más larga de 2 días
 
 </details>
 <!-- /actividad -->
