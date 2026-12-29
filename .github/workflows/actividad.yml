@@ -2,7 +2,7 @@ name: Actualizar actividad del perfil
 
 on:
   schedule:
-    - cron: '23 12 * * *' # 06:23 en El Salvador
+    - cron: '23 12 * * *'
   workflow_dispatch:
 
 permissions:

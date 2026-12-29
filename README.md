@@ -1,10 +1,10 @@
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/portada-fija.svg"><img width="100%" src="assets/portada.svg" alt="¡Hola! Soy Balmore Mendoza. ¡Qué chivo verte por acá! Desarrollo web y móvil."></picture>
 
 <p align="center">
-  <a href="https://portafolio-personal-lime-two.vercel.app/"><strong>Mi portafolio ↗</strong></a> &nbsp; · &nbsp; <a href="https://portafolio-personal-lime-two.vercel.app/#/trayectoria">Trayectoria</a> &nbsp; · &nbsp; <a href="https://portafolio-personal-lime-two.vercel.app/#/contacto">Contacto</a>
+  <a href="https://portafolio-personal-lime-two.vercel.app/"><strong>Mi portafolio ↗</strong></a> &nbsp; · &nbsp; <a href="https://portafolio-personal-lime-two.vercel.app/#/contacto">Contacto</a>
 </p>
 
-👋 Soy **Balmore Mendoza**, desarrollador de software de El Salvador. Estudio Ingeniería en Ciencias de la Computación.
+👋 Soy **Balmore Mendoza**, desarrollador de software.
 
 - 🧩 Me gusta pasar de un boceto a una app que ya puedo probar en mi celular.
 - 📱 Desarrollo para web y Android. También conecto APIs y automatizo tareas con n8n.
