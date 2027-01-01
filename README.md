@@ -62,7 +62,7 @@
 <details>
 <summary>Estadísticas en texto</summary>
 
-28 dic 2025 – 31 dic 2026  
+28 dic 2025 – 1 ene 2027  
 44 contribuciones · 9 días activos · Racha más larga de 2 días
 
 </details>
